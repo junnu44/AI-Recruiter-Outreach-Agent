@@ -1,0 +1,50 @@
+# =============================================
+# AI Recruiter Outreach Agent - Git Ignore
+# =============================================
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads & Generated Content
+uploads/*
+!uploads/.gitkeep
+generated_emails/*
+!generated_emails/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# OAuth Tokens
+token.json
+token.pickle
+*.token
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
